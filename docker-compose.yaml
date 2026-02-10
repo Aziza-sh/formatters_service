@@ -1,0 +1,12 @@
+
+services:
+  formatters_service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: formatters_container
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    restart: unless-stopped

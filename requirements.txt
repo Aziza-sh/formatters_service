@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+slowapi
+typing-extensions
+pydantic
+black
+sqlparse
+prometheus-fastapi-instrumentator
